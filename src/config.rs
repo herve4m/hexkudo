@@ -22,12 +22,12 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 //! Configuration options.
 
-pub const VERSION: &str = "0.1.0";
+pub const VERSION: &str = "0.1.1";
 pub const GETTEXT_PACKAGE: &str = "hexkudo";
 pub const LOCALEDIR: &str = "/usr/local/share/locale";
 pub const PKGDATADIR: &str = "/usr/local/share/hexkudo";
 pub const APPLICATION_ID: &str = "io.github.herve4m.Hexkudo";
-pub const COPYRIGHT_NOTICE: &str = "0.1.0
+pub const COPYRIGHT_NOTICE: &str = "0.1.1
 Copyright (C) 2025 Hervé Quatremain
 License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>
 This is free software: you are free to change and redistribute it.
