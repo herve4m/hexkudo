@@ -56,6 +56,12 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.1" date="2026-12-07">
+      <url type="details">https://github.com/herve4m/hexkudo/blob/main/CHANGELOG.rst#v011</url>
+      <description translate="no">
+        <p>Update to GNOME 51</p>
+      </description>
+    </release>
     <release version="0.1.0" date="2025-11-06">
       <url type="details">https://github.com/herve4m/hexkudo/blob/main/CHANGELOG.rst#v010</url>
       <description translate="no">
