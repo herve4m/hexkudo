@@ -25,7 +25,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 //! Puzzle selection view.
 
 use log::debug;
-use rand::Rng;
+use rand::RngExt;
 
 use adw::prelude::*;
 use adw::subclass::prelude::*;

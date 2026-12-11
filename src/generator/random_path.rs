@@ -23,7 +23,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 //! Generate a random path.
 
 use log::debug;
-use rand::Rng;
+use rand::RngExt;
 use rand::seq::SliceRandom;
 use std::time::Instant;
 
