@@ -26,7 +26,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::generator::puzzles;
 use gettextrs::gettext;
-use rand::Rng;
+use rand::RngExt;
 
 pub const NAME: &str = "Square";
 pub const DIFFICULTY: puzzles::Difficulty = puzzles::Difficulty::Medium;
